@@ -1,0 +1,18 @@
+name: Import CC0 characters
+on:
+  push:
+    paths: ['import_assets.py']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python import_assets.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Humans Animals catalog.csv
+          git commit -m "Import verified CC0 GLBs and catalog"
+          git push
