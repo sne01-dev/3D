@@ -1,5 +1,7 @@
 # 3D animation library
 
+**[Orbit collection](Orbit)** · [Blender preview](Orbit/Preview.png) · [450 new GLBs](Orbit/models.csv) · [455 restyled copies](Orbit/Restyled) · [Design sheets](Orbit/Sheets)
+
 Download a single GLB from [Humans](Humans) or [Animals](Animals). In Blender, use File → Import → glTF 2.0. The [catalog](catalog.csv) lists skin and animation clip counts. A rigged model with zero clips needs your own animation.
 
 | Folder | Base models | Total GLBs | With animation clips |
